@@ -14,5 +14,6 @@
     ./go-vanity.nix
     ./forgejo.nix
     ./ntfy.nix
+    ./restic.nix
   ];
 }

@@ -9,4 +9,6 @@ in {
   "cloudflare-tunnel.age".publicKeys = alexghrKeys ++ [hostKey];
   "ntfy-mcp.age".publicKeys = alexghrKeys ++ [hostKey];
   "website_env.age".publicKeys = alexghrKeys ++ [hostKey];
+  "restic-password.age".publicKeys = alexghrKeys ++ [hostKey];
+  "restic-rclone.age".publicKeys = alexghrKeys ++ [hostKey];
 }
